@@ -1,0 +1,30 @@
+CAHAYA BOUTIQUE — UNIVERSAL FAVICON
+==================================
+
+Paket logo CB emas untuk cahayaboutique.com.
+Ikon browser transparan; ikon layar utama memiliki latar gelap untuk kontras.
+Warna website tidak diubah.
+
+INSTALASI GITHUB + CLOUDFLARE
+1. Ekstrak ZIP.
+2. Upload seluruh file .ico, .png, dan site.webmanifest ke folder static root
+   website. Jika situs memakai folder public/, letakkan di public/.
+   Untuk situs static sederhana, biasanya satu folder dengan index.html.
+3. Buka index.html yang sudah ada. Jangan menggantinya.
+4. Salin isi KODE-HEAD.txt ke dalam <head> ... </head>.
+   Ganti tag favicon yang lama agar tidak duplikat.
+5. Jika sudah memiliki site.webmanifest, gabungkan properti icons saja
+   dan pertahankan konfigurasi aplikasi yang sudah ada.
+6. Commit perubahan GitHub, tunggu deployment Cloudflare selesai.
+7. Buka https://cahayaboutique.com/favicon.ico dan
+   https://cahayaboutique.com/site.webmanifest untuk memastikan tersedia.
+8. Muat ulang dengan Ctrl+F5. Jika favicon lama masih muncul, gunakan
+   jendela privat. Cache favicon dapat bertahan lebih lama.
+
+CATATAN
+- Manifest menetapkan identitas dan ikon. Kemampuan instalasi PWA/offline
+  tetap memerlukan implementasi aplikasi yang sesuai.
+- Ikon maskable memiliki margin aman agar tidak mudah terpotong.
+- Google dapat menampilkan logo setelah recrawl, tetapi tidak menjamin
+  ikon akan muncul dalam hasil pencarian.
+- Paket ini belum di-deploy atau diuji pada perangkat fisik.
